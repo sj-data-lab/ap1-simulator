@@ -1,0 +1,63 @@
+teil,eingabe,erwartete_punkte,art,quelle,begruendung
+1c,"{""betrag"": ""14,806.08""}",3,exakt,Audit,
+2b,"{""dauer"": ""60 Sekunden""}",0,exakt,Audit,
+1a,Ein Projekt ist einmalig? Nein. Es ist zeitlich begrenzt? Nein. Es hat ein eigenes Budget? Nein.,0,exakt,Audit,
+1a,Nicht wiederkehrendes Vorhaben. Ein von anderen Aufträgen getrenntes Vorhaben. Es hat einen eigenen Etat.,3,exakt,Audit,
+1c,"{""betrag"": ""14806.08"", ""t1c"": ""12 + 1150 = 1162""}",3,exakt,Audit,
+1d,Die Kosten steigen nicht. Die Qualität sinkt nicht.,0,exakt,Audit,
+1d,Für den Eiltermin wird eine teure Expresslieferung bestellt. Ein Teil der vereinbarten Funktionen wird auf später verschoben.,4,exakt,Audit,
+1e,Der Auftragnehmer erstellt das Lastenheft und schreibt die Umsetzung hinein. Der Auftraggeber erstellt das Pflichtenheft und sammelt die Anforderungen.,0,exakt,Audit,
+1e,"Das Elbkontor beschreibt im ersten Dokument, was es benötigt. Kranich IT erläutert im zweiten Dokument, wie es dieses Vorhaben verwirklicht.",4,manuell,Audit,Zuordnung nur über „erstes/zweites Dokument“ bzw. „Ersteres/Letzteres“; automatisch nicht verlässlich erkennbar
+2b,"{""dauer"": ""60"", ""t2b"": ""180 + 500 = 680""}",3,exakt,Audit,
+2b,"{""dauer"": ""60.0 min""}",3,exakt,Audit,
+2c,Switch: Schicht 2 und IP-Adressen. Router: Schicht 3 und MAC-Adressen.,2,exakt,Audit,
+2c,Ein Switch ist eine Mehrport-Bridge auf der Sicherungsebene und vermittelt Ethernet-Frames anhand ihrer Ziel-Hardwareadresse. Ein Router arbeitet auf der Vermittlungsebene und leitet Datagramme anhand der Zieladresse des Internetprotokolls weiter.,4,exakt,Audit,
+2e,Das Gerät steht im Netzwerk. Es hat eine Kapazität.,0,exakt,Audit,
+2e,Nach einem Austausch des Arbeitsplatzrechners sind die bisherigen Ordner sofort wieder verfügbar. Die Kolleginnen bearbeiten dieselben Projektakten statt auseinanderlaufender Kopien.,2,exakt,Audit,
+3b,Die Mail hat eine Anrede und einen Link. Sie erwähnt ein Passwort.,0,exakt,Audit,
+3b,Die Nachricht täuscht die Bank durch einen einzigen ausgetauschten Buchstaben in der Absenderkennung vor.,2,exakt,Audit,
+3d,Die Antwort klingt überzeugend und stimmt mit den Tatsachen überein.,0,exakt,Audit,
+3d,"Das Modell nennt eine frei erfundene, glaubwürdig klingende Lieferzeit.",3,exakt,Audit,
+3e,Wir haben eine Datenbank und Mitarbeitende.,0,exakt,Audit,
+3e,"Sobald jemand eine individuelle Rückzahlung verlangt, übernimmt das Serviceteam den Dialog. Als Antwortmaterial wird ausschließlich der freigegebene Produktkatalog zugelassen.",4,exakt,Audit,
+3f,Eine PIN und ein zweites Passwort reichen aus.,0,exakt,Audit,
+3f,Man weist einerseits den Besitz eines kryptografischen Sicherheitsschlüssels nach und gibt andererseits die persönliche Geheimzahl ein.,2,exakt,Audit,
+4b,FÜR JEDEN x IN werte: WENN x > 0: anzahl ← anzahl + 1; summe ← summe - x. WENN anzahl = 0: RÜCKGABE 0. SONST RÜCKGABE summe / anzahl.,5,exakt,Audit,
+4b,"gültig ← FILTER(werte, wert ↦ wert > 0)
+WENN LÄNGE(gültig) = 0: LIEFERE 0
+LIEFERE MITTELWERT(gültig)",6,exakt,Audit,
+4d,Die Schrift bleibt klein. Texte werden ausschließlich anhand der Farbe unterschieden.,0,exakt,Audit,
+4d,Grafiken erhalten ein textliches Äquivalent. Jede Funktion lässt sich mit Tabulator und Eingabetaste auslösen.,4,exakt,Audit,
+4e,Black-Box prüft die internen Zweige anhand des Codes. White-Box kennt den Code nicht und testet nur Ein- und Ausgaben.,0,exakt,Audit,
+4e,Ersteres leitet die Testfälle aus dem spezifizierten Außenverhalten ab. Letzteres wählt Fälle anhand der internen Kontrollflüsse des Prüflings.,4,manuell,Audit,Zuordnung nur über „erstes/zweites Dokument“ bzw. „Ersteres/Letzteres“; automatisch nicht verlässlich erkennbar
+1a,"Projekte sind einmalig, haben ein festes Budget und einen Endtermin",3,exakt,eigen,
+1a,Ein Projekt ist eine Routineaufgabe im Tagesgeschäft,0,exakt,eigen,
+1d,"Wenn es schneller gehen soll, wird es teurer. Und die Qualität leidet.",4,exakt,eigen,
+1d,Zeit wird kürzer.,0,exakt,eigen,
+1e,"Lastenheft = Kunde, was er will. Pflichtenheft = Dienstleister, wie es umgesetzt wird.",4,exakt,eigen,
+2c,"Switch: Layer 2, MAC. Router: Layer 3, IP",4,exakt,eigen,
+2c,"Der Router verbindet verschiedene Netze, der Switch verbindet Geräte im selben Netz anhand der MAC Adresse",1,exakt,eigen,neue 1-Punkt-Teilung: nur MAC richtig zugeordnet
+2e,Alle können darauf zugreifen. Backups sind einfacher.,4,exakt,eigen,
+3b,"unbekannter Absender, Links zu komischen Seiten, Rechtschreibfehler",6,exakt,eigen,
+3b,Die Mail kommt vom Chef,0,exakt,eigen,
+3d,"Die KI erfindet Antworten, die überzeugend wirken aber falsch sind",3,exakt,eigen,
+3d,Die KI ist abgestürzt,0,exakt,eigen,
+3e,Antworten von Mitarbeitern kontrollieren lassen; nur auf eigene FAQ zugreifen,4,exakt,eigen,
+3f,Passwort und zusätzlich Code per App,2,exakt,eigen,
+4d,"Bilder bekommen Alt-Texte, Seite mit Tastatur bedienbar",4,exakt,eigen,
+4e,Beim Blackbox Test kennt man den Code nicht. Beim Whitebox Test kennt man den Quellcode.,4,exakt,eigen,
+4b,"for x in werte:
+ if x>0: s+=x; n+=1
+if n==0: return 0
+return s/n",6,exakt,eigen,
+1a,"- einmalig
+- Budget
+- Kosten begrenzt
+- zeitlich begrenzt",2,exakt,eigen,"„Budget“ und „Kosten begrenzt“ sind dasselbe Merkmal, vierte Nennung zählt nicht"
+1a,"Ich trinke Wasser.
+Das Wetter ist schön.
+Montag ist Wochenanfang.
+einmalig
+Ziel
+Budget",0,exakt,eigen,nur die ersten drei Nennungen zählen
+2c,Ein Switch arbeitet auf Schicht 3 und nutzt IP-Adressen. Ein Router arbeitet auf Schicht 2 und nutzt MAC-Adressen.,0,exakt,eigen,Schichten und Adressen vertauscht
