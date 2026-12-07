@@ -2,17 +2,17 @@
 
 Eine Übungsprüfung für die **Abschlussprüfung Teil 1 (AP1)** der IT-Berufe: 90 Minuten, 100 Punkte, 4 Aufgaben. Nach dem Abgeben bewertet die Seite deine Antworten und zeigt die Musterlösung.
 
-Alles steckt in einer einzigen Datei, die in jedem Browser läuft. Keine Anmeldung, kein Installieren, deine Antworten verlassen den Rechner nicht.
+**Direkt starten:** [sj-data-lab.github.io/ap1-simulator/ap1-simulator.html](https://sj-data-lab.github.io/ap1-simulator/ap1-simulator.html)
 
-> **Inoffiziell, mit KI erstellt und in Arbeit.** Aufgaben, Bewertung und Texte wurden mit KI-Modellen erstellt und geprüft, u. a. mit Claude (Anthropic). Keine IHK-Aufgaben. Bisher gibt es **einen Prüfungssatz** (Satz 1), weitere folgen. Bitte nur im Kurs weitergeben.
+Keine Anmeldung, kein Installieren, deine Antworten verlassen den Rechner nicht.
+
+> **Inoffiziell, mit KI erstellt und in Arbeit.** Aufgaben, Bewertung und Texte wurden mit KI-Modellen erstellt und geprüft, u. a. mit Claude (Anthropic). Keine IHK-Aufgaben. Bisher gibt es **einen Prüfungssatz** (Satz 1), weitere folgen.
 
 ## So benutzt du den Simulator
 
-1. Oben in der Dateiliste auf **`ap1-simulator.html`** klicken.
-2. Rechts oben auf das **Download-Symbol** (Pfeil nach unten, „Download raw file“) klicken.
-3. Die heruntergeladene Datei **doppelklicken**. Sie öffnet sich im Browser.
+Den **[Link oben](https://sj-data-lab.github.io/ap1-simulator/ap1-simulator.html)** im Browser öffnen, fertig. Am Handy geht es auch, mit einem Laptop oder PC ist das Schreiben aber angenehmer.
 
-Am Handy geht es auch, mit einem Laptop oder PC ist das Schreiben aber angenehmer.
+**Ohne Internet üben:** Die Seite ist eine einzige Datei. In der Dateiliste oben auf **`ap1-simulator.html`** klicken, rechts oben auf das **Download-Symbol** („Download raw file“) und die Datei per Doppelklick im Browser öffnen.
 
 ## So wird bewertet
 
